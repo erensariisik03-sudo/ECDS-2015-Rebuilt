@@ -1,0 +1,10 @@
+# Extreme Native 0.18.0 Changelog
+
+1. **NPC Traffic Waiting, Intersection Yielding & Turn Clearance**: Widened NPC crossing/turning detection cones, added deterministic intersection yielding (`hard_stop` when an NPC or player is within `stop_gap`), and added lateral steering separation in turns so NPCs wait for each other instead of colliding or scraping sides.
+2. **Removed Player Car Taillight Flares**: Disabled rear taillight flare billboards on playable vehicles while preserving player headlights and NPC taillights.
+3. **2-Second Airborne Redline Hold Before Coast-Down**: When wheels spin freely in mid-air (`wheels_free`) and gas (forward or reverse) is released, the engine now holds near redline for 2 full seconds (`free_rev_hold = 2.0f`) before smoothly slowing down.
+4. **Red-Striped Stunt Ramp & Vertical Quarter-Pipe Boost**: Extracted all `Rampas` and `Airport_Ramp_05_*` stunt ramp bounding boxes from `world.bin` into `Scene::stunt_ramps` and applied dedicated forward boost + curved downforce on stunt ramps so vehicles climb vertical red-striped quarter-pipes and loops cleanly without stalling while building walls remain non-climbable.
+5. **Closed Garage Door Inside Car Paint Workshop**: Rendered the closed `garage_gate_` shutter across the front workshop doorway (`z = +13.58`, `x = [4.52, 11.96]`) in addition to the rear gate so no blue sky gap is visible while painting.
+6. **Instant Auto Paint Shop Entry at Any Speed**: Removed the `< 18 m/s` speed cap and added swept doorway-threshold detection (`depth >= 1.0m`) so entering a paint shop fast or slow triggers the workshop immediately as the car crosses the gate.
+7. **Exact Vertical Hitbox Bounds on Breakable Props**: Replaced the fixed `5.5m` vertical check with each prop's true mesh `min_y` / `max_y` bounds so jumping cleanly over short fences, barriers, signs, or parked cars no longer shatters them from mid-air.
+8. **Removed `KMH` Label from Top HUD**: Removed the `KMH` sprite from the driving HUD speed display.

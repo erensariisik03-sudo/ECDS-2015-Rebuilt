@@ -1,0 +1,137 @@
+{
+  "engine_audio": {
+    "source_clip": "8000-clickfix",
+    "sample_rate": 48000,
+    "format": "signed PCM16 little endian mono",
+    "frames": 111595
+  },
+  "source_scenes": [
+    {
+      "file": "level1",
+      "batches": 20,
+      "collision_triangles": 30141
+    },
+    {
+      "file": "level8",
+      "batches": 39,
+      "collision_triangles": 55026
+    },
+    {
+      "file": "level23",
+      "batches": 10,
+      "collision_triangles": 13748
+    },
+    {
+      "file": "level24",
+      "batches": 8,
+      "collision_triangles": 10286
+    },
+    {
+      "file": "level25",
+      "batches": 7,
+      "collision_triangles": 9661
+    },
+    {
+      "file": "level26",
+      "batches": 8,
+      "collision_triangles": 6084
+    },
+    {
+      "file": "level4",
+      "batches": 48,
+      "collision_triangles": 35685
+    },
+    {
+      "file": "level5",
+      "batches": 24,
+      "collision_triangles": 3834
+    },
+    {
+      "file": "level6",
+      "batches": 9,
+      "collision_triangles": 1870
+    },
+    {
+      "file": "level7",
+      "batches": 4,
+      "collision_triangles": 756
+    },
+    {
+      "file": "level14",
+      "batches": 29,
+      "collision_triangles": 83229
+    }
+  ],
+  "source_vehicle": "b2cc90f0f0aa1484bbfad019dc99f26b",
+  "unity_version": "4.7.2f1",
+  "world_render_batches": 1515,
+  "vehicle_render_batches": 12,
+  "vertices": 713182,
+  "triangles": 471819,
+  "collision_triangles": 250320,
+  "traffic_routes": 20,
+  "traffic_waypoints": 160,
+  "textures": 85,
+  "origin_unity_reflected": [
+    388.7797088623047,
+    -4.704988479614258,
+    -175.22875595092773
+  ],
+  "warnings": [
+    [
+      "level4",
+      "Airport_Wall_02_002",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_006",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_003",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_039",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_037",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_024",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_020",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ],
+    [
+      "level4",
+      "Airport_Wall_02_007",
+      "empty/unreadable collision mesh: too many indices for array: array is 0-dimensional, but 2 were indexed"
+    ]
+  ],
+  "music": {
+    "source_clip": "Fifth_Street_Parade_Jam",
+    "sample_rate": 24000,
+    "channels": 1,
+    "format": "signed PCM16 little endian mono",
+    "frames": 2300238,
+    "sha256": "24ebc986f13f7c0f1a0dd97761320d275be1be943ef80d96800d419f130108af"
+  },
+  "sky_filter": {
+    "original_face_size": 256,
+    "output_face_size": 1024,
+    "resize": "Lanczos",
+    "sampling": "linear + mipmaps",
+    "note": "Source upscaled; no new high resolution detail"
+  }
+}

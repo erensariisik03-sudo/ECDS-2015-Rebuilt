@@ -1,0 +1,7 @@
+# Extreme Native 0.12.0
+
+- **3D NPC Trafik Fiziği**: Çarpışmalarda NPC araçları artık 3D zıplama (`knock_vel.y`), çarpma açısına göre 3D pitch/roll savrulma ve devrilme, duvar sekmesi, yere indikten sonra yaylı düzelme ve normal sürüşte fren/gaz süspansiyon eğimi ile orijinal *Extreme Car Driving Simulator* hissiyatında tepki veriyor.
+- **Orijinal Top Speed Kalibrasyonu**: 26 oynanabilir aracın tamamının güç (`force_mult`) ve azami hız (`top_mult`) değerleri ile aerodinamik sürüklenme (`airDrag` katsayısı) orijinal oyundaki gerçek hız seviyelerine (`REVENTIN` ~337 KM/H, `BAYLON` ~415 KM/H, `ALIGERA` ~405 KM/H, süper arabalar 345–388 KM/H, SUV/kamyonlar 252–298 KM/H) kalibre edildi.
+- **Güçlü Rampa Tırmanma Performansı**: Motor çekiş kuvveti (`14800 N`), 4 çeker tork dağılımı (ön %35 / arka %65) ve dik rampalarda aktif eğim destek kuvveti eklenerek rampalardan çıkarken aracın bayılması giderildi.
+- **Orijinal Garaj Kapısı (`Workshop_Gate_01`)**: Garaj içi yapay 2D sarı-siyah şeritli kaplama kaldırıldı; hem garaj içinde hem de haritadaki 4 *Auto Paint Shop* girişinde orijinal 3D `garage_gate.bin` kapısı üst kasaya sarılarak açılan gerçek kepenk animasyonuna geçirildi.
+- **Orijinal Araç Kurtarma / Düzeltme (`GameLogic::Reset`)**: Araç düzeltme butonuna basıldığında araç zeminin `3.5 m` üzerine kaldırılıyor, duvarlardan kurtarılıyor, eğim/yatma açıları tamamen sıfırlanıp doğrusal ve açısal hızları temizlenerek orijinal oyundaki gibi yüksekten düz şekilde bırakılıyor.

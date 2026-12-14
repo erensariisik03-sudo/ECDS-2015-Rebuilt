@@ -1,0 +1,9 @@
+# Extreme Native 0.19.0 Changelog
+
+1. **NPC Post-Crash Recovery, Road-Only City Driving & Smooth Pure-Pursuit Turns**:
+   - Fixed knocked NPCs getting stuck/stopped after collisions by smoothly locating the nearest road waypoint, aligning heading along the lane, giving a rolling restart (`6.5 m/s`), syncing Bullet via `teleport()`, and adding an intersection anti-deadlock timer (`> 2.2s`).
+   - Kept all City, Airport, and Forest routes strictly on their authored Unity lanes (`lane_w = 0`, `direction = 1`) and chained open road ends to the nearest connected road start so city NPCs never cut diagonally across grass/parks (leaving Offroad/Forest routes untouched).
+   - Upgraded NPC cornering to 11m pure-pursuit lookahead steering for smooth, road-hugging turns.
+2. **Real Supercar Models for All Collectible Miniature Toy Cars**: Replaced NPC vehicles on the 25 extra collectible toy cars with their authentic supercar/collectible `.bin` models (`cars/limpeza.bin`, `cars/baylon.bin`, `cars/homer.bin`) alongside the 10 baked `MiniBuhaira` supercars.
+3. **Stunt Ramp Boost Restricted Strictly to Giant Airport Ramps Only**: Narrowed `Scene::stunt_ramps` exclusively to the giant vertical red-striped airport ramps (`Airport_Ramp_05_*` with height `> 10m`) and required the vehicle to be climbing (`f.y() > 0.14f`) inside tight ramp bounds so flat roads, city ramps, and parking ramps receive zero boost.
+4. **Collectible Miniature Supercar Pickup + Original Pull-Down Popup Window**: Driving through any of the 35 miniature supercars now collects it (hiding its model and sparkle beacon) and slides down an ECDS-style `CollectablePullDownBehaviour` mini-window displaying the collected supercar's icon, name, set count (`X / 10` or `X / 5`), and overall `TOTAL N / 35` progress (no currency/rewards).

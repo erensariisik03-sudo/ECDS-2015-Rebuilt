@@ -1,0 +1,23 @@
+build/
+dist/
+.venv/
+__pycache__/
+*.idsig
+*.log
+
+# Original copyrighted game assets (excluded from open-source repo)
+assets/*.bin
+assets/*.pcm
+assets/*.png
+assets/cars/
+assets/npc/
+assets/paint/
+assets/sky/
+assets/sky_night/
+assets/textures/
+android/res/mipmap-*/ic_launcher.png
+
+# Signing keys
+android/test.keystore
+*.keystore
+*.jks

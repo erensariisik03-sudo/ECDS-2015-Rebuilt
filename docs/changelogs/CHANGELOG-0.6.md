@@ -1,0 +1,8 @@
+# Extreme Native 0.6.0
+
+- **Curb-Climbing & Zero Self-Damage**: Replaced the low square chassis box with a raised, front/rear beveled `btConvexHullShape` and increased suspension travel (`0.24m`) and max force (`1.85x` weight) so curbs and ramps climb cleanly without snagging. Fixed `capture_impacts()` to project impacts onto the contact normal and ignore gentle road/curb grazes, eliminating phantom self-damage.
+- **Neutral / Handbrake Engine Revving**: Holding gas + handbrake (or gas + brake) while stationary keeps the car planted in Neutral (`N`) and revs the engine up to `9000 RPM` with a realistic rev-limiter bounce.
+- **Night Mode & Dynamic Headlights**: Added a seamless 1024×1024 starry night skybox (`assets/sky_night/0..5.png`) with moonlight, `DAY/NIGHT` toggle in Choose Map & Settings, dynamic 95m forward headlight spotlight beam in `world.frag`, and glowing headlight/taillight/brake-light lenses on player and NPC cars.
+- **NPC Traffic Physics & Spatial Audio**: Player-to-NPC impacts now physically knock, spin, stun, and dent NPC traffic vehicles before they brake and recover onto their routes. Added a stereo spatial + Doppler NPC engine audio voice in `android_main.cpp`.
+- **Garage Shutter Animation, Sound & Performance Specs**: Entering Garage now plays a metallic rolling shutter door animation paired with a synthesized electric shutter motor sound. Added functional `SPEC: STOCK / SPORT / EXTREME` upgrades in Garage (`+16%` / `+32%` torque and higher top speed).
+- **Checkpoint Missions (All 3 Zones)**: Added `MISSION ON / FREE ROAM` toggle in Choose Map, zone-aware 5-checkpoint circuits for City, Airport, and Forest, a glowing 3D checkpoint beacon, HUD score/timer/distance readout, and checkpoint chime SFX.

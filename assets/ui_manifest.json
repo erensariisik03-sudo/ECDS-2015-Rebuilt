@@ -1,0 +1,393 @@
+{
+  "source": "original APK UIAtlas/UISpriteData",
+  "sprites": [
+    {
+      "sprite": "icon_car",
+      "atlas": "AtlasComun",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2740,
+      "rect": [
+        966,
+        771,
+        56,
+        48
+      ]
+    },
+    {
+      "sprite": "icon_map",
+      "atlas": "AtlasComun",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2740,
+      "rect": [
+        847,
+        500,
+        29,
+        29
+      ]
+    },
+    {
+      "sprite": "icon_play",
+      "atlas": "AtlasComun",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2740,
+      "rect": [
+        207,
+        248,
+        37,
+        42
+      ]
+    },
+    {
+      "sprite": "white_circle",
+      "atlas": "AtlasComun",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2740,
+      "rect": [
+        919,
+        428,
+        70,
+        70
+      ]
+    },
+    {
+      "sprite": "Coche1Icon",
+      "atlas": "AtlasCarsIcons_Extreme",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2752,
+      "rect": [
+        241,
+        182,
+        123,
+        48
+      ]
+    },
+    {
+      "sprite": "title_game0",
+      "atlas": "AtlasCarsIcons_Extreme",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2752,
+      "rect": [
+        241,
+        743,
+        547,
+        71
+      ]
+    },
+    {
+      "sprite": "abs",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        836,
+        328,
+        126,
+        51
+      ]
+    },
+    {
+      "sprite": "brake",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        880,
+        515,
+        128,
+        79
+      ]
+    },
+    {
+      "sprite": "camera",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        421,
+        277,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "control_accelerometer",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        934,
+        794,
+        79,
+        40
+      ]
+    },
+    {
+      "sprite": "control_arrows",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        627,
+        3,
+        71,
+        29
+      ]
+    },
+    {
+      "sprite": "control_steering_wheel",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        963,
+        324,
+        56,
+        55
+      ]
+    },
+    {
+      "sprite": "esp",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        803,
+        612,
+        126,
+        51
+      ]
+    },
+    {
+      "sprite": "gas",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        701,
+        602,
+        101,
+        190
+      ]
+    },
+    {
+      "sprite": "gear",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        803,
+        597,
+        58,
+        14
+      ]
+    },
+    {
+      "sprite": "handbrake",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        524,
+        277,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "icon_back",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        972,
+        386,
+        48,
+        48
+      ]
+    },
+    {
+      "sprite": "icon_garage",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        627,
+        98,
+        96,
+        87
+      ]
+    },
+    {
+      "sprite": "icon_mode_freemode",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        359,
+        64,
+        60,
+        60
+      ]
+    },
+    {
+      "sprite": "icon_mode_traffic",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        934,
+        436,
+        67,
+        64
+      ]
+    },
+    {
+      "sprite": "kmh",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        862,
+        599,
+        54,
+        12
+      ]
+    },
+    {
+      "sprite": "left",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        524,
+        71,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "off",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        932,
+        598,
+        91,
+        26
+      ]
+    },
+    {
+      "sprite": "on",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        836,
+        301,
+        63,
+        26
+      ]
+    },
+    {
+      "sprite": "pause",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        256,
+        22,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "repair",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        524,
+        174,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "respawn",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        421,
+        71,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "right",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        421,
+        174,
+        102,
+        102
+      ]
+    },
+    {
+      "sprite": "steering_wheel",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        701,
+        793,
+        232,
+        231
+      ]
+    },
+    {
+      "sprite": "tc",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        724,
+        249,
+        126,
+        51
+      ]
+    },
+    {
+      "sprite": "white_button",
+      "atlas": "AtlasMenu",
+      "asset_file": "sharedassets0.assets",
+      "path_id": 2943,
+      "rect": [
+        724,
+        184,
+        64,
+        64
+      ]
+    }
+  ],
+  "showrooms": [
+    {
+      "scene": "level0",
+      "anchor": "Target",
+      "camera_path_id": 1924,
+      "mesh_batches": 26,
+      "binary": "lobby.bin"
+    },
+    {
+      "scene": "level2",
+      "anchor": "CarContainer",
+      "camera_path_id": 683,
+      "mesh_batches": 15,
+      "binary": "garage.bin"
+    }
+  ]
+}

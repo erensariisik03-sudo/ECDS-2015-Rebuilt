@@ -1,0 +1,72 @@
+name: Build & Verify Engine (ARM64 + ARMv7a)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install Ninja and Android NDK r27c
+        run: |
+          set -euo pipefail
+          if ! command -v ninja >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ninja-build
+          fi
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          mkdir -p "$SDK"
+          SDKMANAGER="$(find "$SDK/cmdline-tools" -maxdepth 3 -type f -name sdkmanager 2>/dev/null | head -n 1 || true)"
+          if [ -z "$SDKMANAGER" ]; then
+            curl -fsSL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o /tmp/cmdline-tools.zip
+            mkdir -p "$SDK/cmdline-tools"
+            rm -rf /tmp/cmdline-unpack "$SDK/cmdline-tools/latest"
+            unzip -q /tmp/cmdline-tools.zip -d /tmp/cmdline-unpack
+            mv /tmp/cmdline-unpack/cmdline-tools "$SDK/cmdline-tools/latest"
+            rm -f /tmp/cmdline-tools.zip
+            SDKMANAGER="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          fi
+          yes | "$SDKMANAGER" --sdk_root="$SDK" --licenses >/dev/null || true
+          "$SDKMANAGER" --sdk_root="$SDK" "ndk;27.2.12479018"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$SDK/ndk/27.2.12479018" >> "$GITHUB_ENV"
+
+      - name: Build Host Engine & Run Tests
+        run: |
+          cmake -S . -B build/host -G Ninja -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build/host --parallel 2
+          if [ -f assets/world.bin ]; then
+            ctest --test-dir build/host --output-on-failure
+          else
+            ctest --test-dir build/host -R original_controls --output-on-failure
+          fi
+
+      - name: Cross-Compile Native Libraries (arm64-v8a & armeabi-v7a)
+        run: |
+          for ABI in arm64-v8a armeabi-v7a; do
+            EXTRA_FLAGS=""
+            if [ "$ABI" = "arm64-v8a" ]; then
+              EXTRA_FLAGS="-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON"
+            else
+              EXTRA_FLAGS="-DANDROID_ARM_NEON=TRUE"
+            fi
+            cmake -S . -B "build/$ABI" -G Ninja \
+              -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
+              -DANDROID_ABI="$ABI" \
+              -DANDROID_PLATFORM=android-26 \
+              -DANDROID_STL=c++_static \
+              -DCMAKE_BUILD_TYPE=Release \
+              -Wno-deprecated $EXTRA_FLAGS
+            cmake --build "build/$ABI" --parallel 2
+          done

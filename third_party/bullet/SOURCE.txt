@@ -1,0 +1,3 @@
+Bullet physics sources from pybullet 3.2.7 source distribution.
+https://github.com/bulletphysics/bullet3
+Distribution SHA256 042879db8d101ac7590dee475fc6aded508b85fe1273fdbbfde1d88bd200e14f
